@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Julie Rockingham – Real Estate & Notary Services</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <div class="logo">
+          <h2>Julie Rockingham</h2>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <!-- Nav Links -->
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="#booking" class="cta-nav-btn">Book Now</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Reliable Real Estate & Notary Services You Can Trust
+          </h1>
+          <p class="hero-subtitle">
+            Professional assistance for home buyers, sellers, and loan signings.
+            Convenient, trustworthy, and dedicated to your success.
+          </p>
+          <div class="hero-buttons">
+            <button
+              class="btn btn-primary"
+              onclick="scrollToSection('booking')"
+            >
+              Book Appointment
+            </button>
+            <button
+              class="btn btn-secondary"
+              onclick="scrollToSection('contact')"
+            >
+              Contact Us
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">
+          Comprehensive real estate and notary solutions tailored to your needs
+        </p>
+
+        <div class="services-grid">
+          <!-- Service Card 1 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-home"></i>
+            </div>
+            <h3>Real Estate Assistance</h3>
+            <p>
+              Expert guidance for buying and selling residential properties. We
+              ensure smooth transactions and clear documentation.
+            </p>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-file-contract"></i>
+            </div>
+            <h3>Notary Services</h3>
+            <p>
+              Licensed notary public services for legal documents, affidavits,
+              and document authentication. Available for appointments throughout
+              Chicago.
+            </p>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <h3>Loan Signing Services</h3>
+            <p>
+              Professional loan document signing and notarization. Fast,
+              reliable, and compliant with all lending institution requirements.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container about-container">
+        <div class="about-image">
+          <div class="image-placeholder">
+            <i class="fas fa-user-tie"></i>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <h2 class="section-title">About Julie Rockingham</h2>
+          <p>
+            With over a decade of experience in real estate and notary services,
+            Julie Rockingham has built her reputation on integrity, attention to
+            detail, and unwavering commitment to client success.
+          </p>
+          <p>
+            Julie is a licensed Notary Public and Real Estate Professional
+            serving the Chicago area. Her expertise spans residential
+            transactions, legal document authentication, and notarized loan
+            signings. Every client interaction is handled with professionalism
+            and care.
+          </p>
+          <p>When working with Julie, you can expect:</p>
+          <ul class="about-list">
+            <li><strong>Reliability:</strong> On-time service, every time</li>
+            <li>
+              <strong>Expertise:</strong> Deep knowledge of real estate and
+              legal documents
+            </li>
+            <li>
+              <strong>Confidentiality:</strong> Your documents and information
+              are secure
+            </li>
+            <li>
+              <strong>Professionalism:</strong> Licensed and insured for peace
+              of mind
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+      <div class="container">
+        <h2 class="section-title">Schedule Your Appointment</h2>
+        <p class="section-subtitle">
+          Book a convenient time that works for you
+        </p>
+
+        <form
+          id="bookingForm"
+          class="booking-form"
+          onsubmit="handleBookingSubmit(event)"
+        >
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              placeholder="John Doe"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              placeholder="john@example.com"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              required
+              placeholder="(555) 000-0000"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="service">Service Needed *</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service...</option>
+              <option value="real-estate">Real Estate Assistance</option>
+              <option value="notary">Notary Services</option>
+              <option value="loan-signing">Loan Signing Services</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="date">Preferred Date *</label>
+            <input type="date" id="date" name="date" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Additional Notes</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Tell us more about your needs..."
+              rows="4"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-large">
+            Book Appointment
+          </button>
+          <p class="form-notice" id="formNotice"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-subtitle">Real feedback from satisfied customers</p>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Julie made our home purchase process incredibly smooth. Her
+              professionalism and expertise gave us confidence every step of the
+              way."
+            </p>
+            <p class="testimonial-author">– Sarah & Michael Chen, Chicago</p>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "The loan signing service was fast and efficient. Julie's
+              attention to detail ensured everything was completed correctly on
+              the first try."
+            </p>
+            <p class="testimonial-author">– David Martinez, Chicago</p>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Highly recommend Julie's notary services. Professional, reliable,
+              and available when you need her. Truly outstanding!"
+            </p>
+            <p class="testimonial-author">– Jennifer Williams, Chicago</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">
+          Serving the Chicago area with professional real estate and notary
+          services
+        </p>
+
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div>
+                <h4>Phone</h4>
+                <p><a href="tel:+1234567890">(123) 456-7890</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>
+                <h4>Email</h4>
+                <p><a href="mailto:julie@example.com">julie@example.com</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <h4>Service Area</h4>
+                <p>Chicago, Illinois and surrounding areas</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div>
+                <h4>Hours</h4>
+                <p>
+                  Monday – Friday: 9:00 AM – 6:00 PM<br />Saturday: By
+                  Appointment
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map Placeholder -->
+          <div class="contact-map">
+            <div class="map-placeholder">
+              <i class="fas fa-map"></i>
+              <p>Google Maps Embed</p>
+              <small>(Add your actual Google Maps embed code here)</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Julie Rockingham</h3>
+            <p>Real Estate & Notary Services</p>
+          </div>
+
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a href="#" aria-label="Twitter"
+                ><i class="fab fa-twitter"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 Julie Rockingham. All rights reserved. | Licensed Notary
+            Public
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
